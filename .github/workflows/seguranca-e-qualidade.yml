@@ -23,3 +23,5 @@ concurrency:
 jobs:
   seguranca-da-raiz:
     uses: ElkysOfficial/ci-templates/.github/workflows/_reusable-seguranca-base.yml@main
+  scanners-de-seguranca:
+    uses: ElkysOfficial/ci-templates/.github/workflows/_reusable-scanners-seguranca.yml@main
