@@ -76,9 +76,9 @@ de ponta a ponta - do primeiro diagnóstico à sustentação em produção.
 
 <div align="center">
 
-| **20+** | **98%** | **2+** | **≤ 2h úteis** |
+| **15+** | **69%** | **1** | **≤ 2h úteis** |
 |:---:|:---:|:---:|:---:|
-| Projetos em produção | Retenção de clientes | Anos de operação | Resposta técnica inicial |
+| Projetos entregues | Retenção de clientes | Ano de operação | Resposta técnica inicial |
 
 </div>
 
